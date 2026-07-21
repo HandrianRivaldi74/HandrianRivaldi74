@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- Banner Seni Jepang Futuristik -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,24,30&height=220&section=header&text=Handrian%20Rivaldi&fontSize=50&fontAlignY=38&animation=twinkling&desc=.NET%20%26%20Full-Stack%20Web%20Developer&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
+<!-- Banner Seni Jepang Futuristik (URL & Parameter Fixed) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&theme=tokyonight&height=220&section=header&text=Handrian%20Rivaldi&fontSize=50&fontAlignY=38&animation=twinkling&desc=.NET%20%26%20Full-Stack%20Web%20Developer&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
 
-<!-- Ilustrasi Ukiyo-e Futuristik / Cyber Wave -->
+<!-- Garis Pembatas Animated Cyber Wave -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-8084-ab3921bb3771.gif" width="100%" height="3px" />
 
 <br />
@@ -12,7 +12,6 @@
 *Architecting robust desktop ecosystems & dynamic web applications.*
 
 </div>
-
 ---
 
 ## 👨‍💻 About Me
@@ -95,10 +94,10 @@ Halo! Saya **Handrian Rivaldi**, seorang *Software Developer* yang berfokus pada
 
 <div align="left">
 
-<a href="www.linkedin.com/in/handrianrivaldi16" target="_blank">
+<a href="https://www.linkedin.com/in/handrianrivaldi16" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="handrianr28@gmail.com">
+<a href="mailto:handrianr28@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -107,5 +106,5 @@ Halo! Saya **Handrian Rivaldi**, seorang *Software Developer* yang berfokus pada
 <br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,24,30&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&theme=tokyonight&height=100&section=footer" width="100%" />
 </div>
