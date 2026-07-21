@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Banner Seni Jepang Futuristik (URL & Parameter Fixed) -->
+<!-- Banner Seni Jepang Futuristik (Fixed URL Encoding) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&theme=tokyonight&height=220&section=header&text=Handrian%20Rivaldi&fontSize=50&fontAlignY=38&animation=twinkling&desc=.NET%20%26%20Full-Stack%20Web%20Developer&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
 
 <!-- Garis Pembatas Animated Cyber Wave -->
@@ -12,6 +12,7 @@
 *Architecting robust desktop ecosystems & dynamic web applications.*
 
 </div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -68,11 +69,14 @@ Halo! Saya **Handrian Rivaldi**, seorang *Software Developer* yang berfokus pada
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=HandrianRivaldi74&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HandrianRivaldi74&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
+<!-- GitHub Stats Card -->
+<img src="https://github-readme-stats.vercel.app/api?username=HandrianRivaldi74&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+<!-- Most Used Languages Card -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HandrianRivaldi74&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top Languages" />
 
 <br />
 
+<!-- Streak Stats Card (Alternative Mirror Service untuk menghindari link mati) -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=HandrianRivaldi74&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
