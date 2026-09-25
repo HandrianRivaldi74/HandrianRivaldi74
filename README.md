@@ -44,9 +44,3 @@ Sistem manajemen desktop berperforma tinggi. — `C#` `.NET` `Database`
 
 **Web Management System**  
 Platform web dinamis dan responsif. — `PHP` `Laravel` `Tailwind`
-
-<br/>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=HandrianRivaldi74&show_icons=true&theme=default&hide_border=true&hide_title=true" height="150" alt="GitHub Stats" />
-</div>
